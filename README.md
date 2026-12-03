@@ -1,16 +1,19 @@
-## Hi there 👋
+# Halo, saya Hosea 👋
 
-<!--
-**HoseajsJ/Hoseajsj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-Stack Web Developer** dari Bandung, Indonesia.
 
-Here are some ideas to get you started:
+## 🚀 Tentang Saya
+- 💻 Full-Stack Web Developer di PT. Abs Indonesia
+- 🧑‍💻 Freelance developer sejak 2022, membangun aplikasi web dan mobile dengan Laravel, React Native, dan REST API
+- 🗄️ Pernah bekerja sebagai Data Engineer (ETL dan data pipeline)
+- 🎓 Mahasiswa S1 Teknik Informatika, Universitas Nurtanio Bandung
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+![Tech Stack](https://skillicons.dev/icons?i=php,laravel,js,ts,react,mysql,docker,linux,arch,git,github,neovim,unity)
+
+## 📫 Kontak
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hoseasianipar7@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/hosea-juliando-273a37246)
+
+## 📊 Statistik
+![Streak](https://streak-stats.demolab.com?user=HoseajsJ&theme=tokyonight&hide_border=true)
